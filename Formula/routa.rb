@@ -3,8 +3,8 @@
 class Routa < Formula
   desc "Local PHP sites on .test: Caddy, DNS, PHP-FPM and services, no containers"
   homepage "https://github.com/scottzirkel/routa"
-  url "https://github.com/scottzirkel/routa/releases/download/v1.17.0/routa_1.17.0_darwin_arm64.tar.gz"
-  sha256 "6bc76d6dd7a448b74eec461196f398cbbaf22f436bf255bf24ad35eafa38fc09"
+  url "https://github.com/scottzirkel/routa/releases/download/v1.18.0/routa_1.18.0_darwin_arm64.tar.gz"
+  sha256 "712b2e6920cf8cc7e60e6b0957e93e0478c64b57077876c72d6786c2e2137d59"
 
   depends_on arch: :arm64
   depends_on "caddy"
@@ -16,13 +16,15 @@ class Routa < Formula
 
   def caveats
     <<~TEXT
-      Set routa up (asks for your password to trust its HTTPS certificate):
+      Set routa up (asks for your password once):
         routa install
 
-      Then move it onto ports 80 and 443 and route *.test through it:
-        routa cutover
+      Then, in a project folder:
+        routa link
+      and open https://<folder>.test.
 
-      If Laravel Valet or Herd is running, stop it first.
+      Coming from Laravel Sail? Run "sail down" first: Sail's Docker holds
+      port 80. Quit Herd or Valet the same way.
     TEXT
   end
 
