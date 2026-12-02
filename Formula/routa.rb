@@ -3,8 +3,8 @@
 class Routa < Formula
   desc "Local PHP sites on .test: Caddy, DNS, PHP-FPM and services, no containers"
   homepage "https://github.com/scottzirkel/routa"
-  url "https://github.com/scottzirkel/routa/releases/download/v1.19.0/routa_1.19.0_darwin_arm64.tar.gz"
-  sha256 "c8cf2caf443ac4cc3f1a8de19be68435381dc29cbfe7b3463c9fe2f76b1f8378"
+  url "https://github.com/scottzirkel/routa/releases/download/v1.19.1/routa_1.19.1_darwin_arm64.tar.gz"
+  sha256 "aa37c1d8a0890a32988971e3087713b6a2b3538dc6deb2bdb1ba8cfd1abd68b5"
 
   depends_on arch: :arm64
   depends_on "caddy"
